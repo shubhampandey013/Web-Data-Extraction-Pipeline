@@ -1,0 +1,677 @@
+{
+    "source_url": "https://ourworldindata.org/co2-and-greenhouse-gas-emissions",
+    "extracted_at": "2026-01-12T02:57:53.995525",
+    "data": {
+        "tables": [],
+        "image_text": [
+            {
+                "image_url": "https://ourworldindata.org/grapher/temperature-anomaly.png",
+                "extracted_text": "Annual temperature anomalies relative to the pre-industrial period,\nWorld\n\nThe difference in average land-sea surface temperature compared to the 1861-1890 mean, in degrees Celsius.\n\n2°C\n\nUpper bound\n15°C Average\n\n1°C\n\n05°C\n\n05°C ' 1 1 :\n1850 1880 1900 1920 1940 1960 1980 2000 2025\nData source: Met Office Hadley Centre - HadCRUTS (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: The period 1861-1890 is used as the baseline to measure temperature changes relative to pre-industrial times, as recommended by\nthe source."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co-emissions-by-region.png",
+                "extracted_text": "Annual CO, emissions by world region ‘nData\n\nEmissions from fossil fuels and industry are included, but not land-use change emissions. International aviation\nand shipping are included as separate entities, as they are not included in any country's emissions.\n\n40 billion t International\naviation\nInternational\n35 billion t shipping\nOceania\nAsia (excl. China\n30 billion t and India)\n25 billion t\nChina\n20 billion t\n15 billion t India\nAfrica\nSouth America\n10 billion t North America\n(excl. USA)\nUnited States\n5 billion t\n\nEuropean Union\n(27)\nEurope (excl.\not EU-27)\n\n1750 1800 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/d396d57a-b03d-4c59-24ae-c3d86a75d800/w=2062",
+                "extracted_text": "Global greenhouse gas emissions and warming scenarios Quay\n\n— Each pathway comes with uncertainty, marked by the shading from low to high emissions under each scenario. in Data\n—Warming refers to the expected global temperature rise by 2100, relative to pre-industrial temperatures.\n\nAnnual global greenhouse gas emissions\nin gigatonnes of carbon dioxide-equivalents\n\n150 Gt\nNo climate policies\n4.1-4.8°C\n~» expected emissions in a baseline scenario\nif countries had not implemented climate\nreduction policies.\n\n100 Gt\n\n——— Current policies\n\n2.5-2.9°C\n+ emissions with current climate policies in\nplace result in warming of 2.5 to 2.9°C by 2100.\n\nGreenhouse gas emissions\n\nup to the present j Pledges & targets (2.1 °C)\n\n-> emissions if all countries delivered on reduction\npledges result in warming of 2.1°C by 2100.\n\n2°C pathways\n1.5°C pathways\n\n1990 2000 2010 2020 2030 2040 2050 2060 2070 2080 2090 2100\n\nData source: Climate Action Tracker (based on national policies and pledges as of November 2021). Last updated: April 2022.\nOurWorldinData.org - Research and data to make progress against the world’s largest problems. Licensed under CC-BY by the authors Hannah Ritchie & Max Roser."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co-emissions-per-capita.png",
+                "extracted_text": "CO, emissions per capita ‘nData\n\nCarbon dioxide (CO,) emissions from burning fossil fuels and industrial processes. This includes emissions\nfrom transport, electricity generation, and heating, but not land-use change.\n\n2st\n20t\nast\nUnited States\nCanada\n10\nChina\nSouth Africa\nEuropean Union (27)\net World\nUnited Kingdom\nIndia\not : - Kenya\n1750 1800 1850 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/f5db1a91-6bde-4430-3c09-e61fd8df9a00/w=2614",
+                "extracted_text": "Decoupling: Countries that achieved economic [Qaxwam\ngrowth while reducing COz emissions, 2005-20\n\nEmissions are adjusted for trade. This means that CO, emissions caused in the production of imported goods are added to its domestic\nemissions - and for goods that are exported the emissions are subtracted.\n\nAverage incomes are measured by GDP per capita (except for Ireland, for which it is measured by GNI per capita).\n\nin Data\n\nIreland Finland Sweden Denmark Netherlands Estonia\n+43%\n\n+35%\nIncrease in 35%\naverage incomes\nSer person +5% +12% +8% +10%\nDecrease in CO,\nemissions per\nerson -359 -34%\ns0% -44% -41% -41% 35% C\nUSA Canada Germany Belgium New Zealand Israel\n+30%\n+17%\n~ ~ a | = a . <\n-32% -31% -29% -28% -24% -23%\nJapan Singapore Dominican +65% Hungary Australia Zimbabwe\nRepublic\n+39%\n+27%\na << ae on —\n+3”\n—=S 22% 219% -20% -20% -19% -19%\nUkraine Bulgaria Switzerland Hong Kong Slovakia Romania +72%\n+51% +52%\n+29%\n<=. -16% -16% -15% -14% -12%\nCzech Republic Nicaragua Nigeria Azerbaijan +93% Slovenia Croatia\nveThi 9 +23%\n=a —_ 6 —_—— +19% —\n-12% -8% -8% -7% -6% -6%\n\nData sources: Global Carbon Project & World Bank.\nThere are more countries that achieved the same, but only those countries for which data is available and for which each change exceeded 5% are shown.\n\nOurWorldInData.org - Research and data to make progress against the world’s largest problems. Licensed under CC-BY by the author Max Roser"
+            },
+            {
+                "image_url": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/a86c5e25-26f7-4eb3-870c-2fa9c187ad00/w=1200",
+                "extracted_text": "CO, and Greenhouse Gases\n\nby Our World in Data"
+            },
+            {
+                "image_url": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/75ec2665-0aa1-41bd-3c9b-ec14066d7700/w=5000",
+                "extracted_text": "wo\n\n7\nt, /"
+            },
+            {
+                "image_url": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/3efe6fb3-425b-44f7-254c-27023504a100/w=1200",
+                "extracted_text": "Ml"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co-emissions-by-region.png",
+                "extracted_text": "Annual CO, emissions by world region ‘nData\n\nEmissions from fossil fuels and industry are included, but not land-use change emissions. International aviation\nand shipping are included as separate entities, as they are not included in any country's emissions.\n\n40 billion t International\naviation\nInternational\n35 billion t shipping\nOceania\nAsia (excl. China\n30 billion t and India)\n25 billion t\nChina\n20 billion t\n15 billion t India\nAfrica\nSouth America\n10 billion t North America\n(excl. USA)\nUnited States\n5 billion t\n\nEuropean Union\n(27)\nEurope (excl.\not EU-27)\n\n1750 1800 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country.png",
+                "extracted_text": "Annual CO, emissions nD\n\nCarbon dioxide (CO,) emissions from fossil fuels and industry. Land-use change emissions are not included.\n\n12 billion ¢ China\n10 billion t\n8 billion t\n6 billion t\nUnited States\n4 billion t\nIndia\n2billion t\nGermany\nBrazil\nOt ; ; United Kingdom\n1750 1800 1850 1900 1950 2000 2024 — France\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-including-land-use.png",
+                "extracted_text": "Annual CO, emission\n\ns including land-use change, 2024\n\nEmissions include those from fossil fuels and industry, and land-use change. They are measured in tonnes.\n\nNo data ot\nmE\n\nData source: Global Carbon Budget (2025)\nNote: Emissions from land-use change can\n\n100 million t 200 million t 500 million 1billiont — 2billiont —Sbillion t\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nbe positive or negative depending on whether carbon is emitted or sequestered."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-emissions-by-world-region.png",
+                "extracted_text": "Annual greenhouse gas emissions by world region, 1850 to 2024\n\nGreenhouse gas emissions include carbon dioxide, methane and nitrous oxide from all sources, including\nland-use change. They are measured in tonnes of carbon dioxide-equivalents over a 100-year timescale.\n\n60 billion t\nOceania\n\n50 billion t Asia (excl. China\nand India}\n\n40 billion t\n\n30 billion t\nIndia\n\n20 billion t Airco\nSouth America\nNorth America\n(excl. USA)\n\n20billion t United States\n\nEuropean Union\n(27)\n\nEurope (excl.\not EU-27)\n1850 1880 1900 1920 1940 1960 1980 2000 2024\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/temperature-anomaly.png",
+                "extracted_text": "Annual temperature anomalies relative to the pre-industrial period,\nWorld\n\nThe difference in average land-sea surface temperature compared to the 1861-1890 mean, in degrees Celsius.\n\n2°C\n\nUpper bound\n15°C Average\n\n1°C\n\n05°C\n\n05°C ' 1 1 :\n1850 1880 1900 1920 1940 1960 1980 2000 2025\nData source: Met Office Hadley Centre - HadCRUTS (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: The period 1861-1890 is used as the baseline to measure temperature changes relative to pre-industrial times, as recommended by\nthe source."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-by-source.png",
+                "extracted_text": "CO, emissions by fuel or industry type, World\n\n40 billion t Other industry\nFlaring\nCement\n35 billion t\nGas\n30 billion t\n25 billion t\noil\n20 billion t\n15 billion t\n10 billion t\nCoal\nSbillion t\n\not\n\n1750 1800 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co-emissions-per-capita.png",
+                "extracted_text": "CO, emissions per capita ‘nData\n\nCarbon dioxide (CO,) emissions from burning fossil fuels and industrial processes. This includes emissions\nfrom transport, electricity generation, and heating, but not land-use change.\n\n2st\n20t\nast\nUnited States\nCanada\n10\nChina\nSouth Africa\nEuropean Union (27)\net World\nUnited Kingdom\nIndia\not : - Kenya\n1750 1800 1850 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/total-ghg-emissions.png",
+                "extracted_text": "Greenhouse gas emissions, 2024\n\nGreenhouse gas emissions include carbon dioxide, methane and nitrous oxide from all sources, including\nland-use change. They are measured in tonnes of carbon dioxide-equivalents over a 100-year timescale.\n\nNo data Ot 10 million t 30 million t 100 million t 300 million t Lbilliont —3billiont 10 billion t\nt\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nNote: Land-use change emissions can be negative."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector.png",
+                "extracted_text": "ir World\n\nGreenhouse gas emissions by sector, World inData\n\nGreenhouse gas emissions are measured in tonnes of carbon dioxide-equivalents over a 100-year timescale.\n\n18 billion t\nElectricity and heat\n46 billion t\n14 billion t\n12billion t\n40 billion t\n8 billion t Transport\n; Manufacturing and construction\n6 billion ¢ Agriculture\nAbillion Fugitive emissions\nillion Buildings\nIndustry\n2billion t Waste\nLand-use change and forestry\nAviation and shipping\nor Other fuel combustion\n\n1990 1995 2000 2005 2010 2015 2022\nData source: Climate Watch (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nNote: Land-use change emissions can be negative."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-ghg-emissions.png",
+                "extracted_text": "Per capita greenhouse gas emissions, 2024\n\nGreenhouse gas emissions include carbon dioxide, methane and nitrous oxide from all sources, including\nland-use change. They are measured in tonnes of carbon dioxide-equivalents over a 100-year timescale.\n\nas 5\n\nNo data Ot/person 1t/person 2t/person 5t/person 10 t/person 20 t/person\n\nData source: Jones et al. (2025); Population based on various sources (2024)\nNote: Land-use change emissions can be negative.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-ghg-excl-land-use.png",
+                "extracted_text": "Per capita greenhouse gas emissions, excluding land use and\nforestry, 2024\n\nGreenhouse gas emissions are measured in tonnes of carbon dioxide-equivalents per person. Contributions from land-use\nchange and forestry are not included.\n\ninD\n\nNo data Ot at 2t St 10t 20k\na\n\nData source: Jones et al. (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-cement.png",
+                "extracted_text": "Annual CO, emissions from cement, 2024\n\nAnnual emissions of carbon dioxide (CO;) from cement, measured in tonnes.\n\nNodata Ot A million t — 3 milliont 10 milliont 30 million t 100 million t 300 million t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-coal.png",
+                "extracted_text": "Annual CO, emissions from coal, 2024\n\nAnnual emissions of carbon dioxide (CO;) from coal, measured in tonnes.\n\nNodata Ot 1 million t 3 milliont 10 million t 30 million t 100 million t 300 million t ‘billion 3 billion t\n\nData source: Global Carbon Budget (2025)\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-flaring.png",
+                "extracted_text": "Annual CO, emissions from flaring, 2024\n\nAnnual emissions of carbon dioxide (CO;) from flaring, measured in tonnes.\n\nNodata Ot  100,000t 300,000t 1milliont 3milliont 10 million t 30 million t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-gas.png",
+                "extracted_text": "Annual CO, emissions from gas, 2024\n\nAnnual emissions of carbon dioxide (CO;) from gas, measured in tonnes.\n\nNodata Ot 3milliont 10 milliont 30 milliont 100 million t 300 million t 1 billion t\n\nData source: Global Carbon Budget (2025)\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-land-use.png",
+                "extracted_text": "Annual CO, emissions from land-use change, 2024\n\nEmissions from land-use change can be positive or negative depending on whether these changes emit\n\n(positive) or sequester (negative) carbon.\n\nNo data -30 million t -10 milliont -3milliont Ot.\n\nData source: Global Carbon Budget (2025)\n\n3milliont 10 million t 30 million t 100 million t\nLE\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-land-use-per-capita.png",
+                "extracted_text": "Annual CO, emissions from land-use change per capita, 2024\n\nEmi: 1s from land-use change can be positive or negative depending on whether these changes emit\n(positive) or sequester (negative) carbon.\n\n,\nfim.\n, 7\n\nNo data “it -03t -O1t Ot O41t O3t It 3\nZ Gn I =\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-oil.png",
+                "extracted_text": "Annual CO, emissions from oil, 2024\n\nAnnual emissions of carbon dioxide (CO;) from oil, measured in tonnes.\n\nNodata Ot  10milliont 30 milliont 100 million t 30 million t 1 billion t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-gdp-growth.png",
+                "extracted_text": "Annual change in GDP and CO, emissions, World\n\nPercentage change in gross domestic product (GDP) and carbon dioxide (CO,) emissions.\n\n8%\n\n6%\n\n4%:\n\nGDP\n2%\n\nCO, emissions\n\n2%\n“4%\n\n6% r 1 1\n1961 1970 1980 1990 2000 2010 2024\n\nData source: National statistical organizations and central banks, OECD national accounts, and World Bank staff estimates (2025); Global\nCarbon Budget (2025)\n\nNote: GDP is adjusted for inflation.\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/change-co2-annual-pct.png",
+                "extracted_text": "Annual percentage change in CO, emissions, 2024\n\nCarbon dioxide (CO,) emissions from fossil fuels and industry. Land-use change emissions are not included.\n\nNo data 10% 5% — -2% = -1% = 0% 1% 2% 5% 10%\nLE TT\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-co2-per-capita-equity.png",
+                "extracted_text": "Are consumption-based CO, per capita emissions above or below the\nglobal average? 2023\n\nConsumption-based emissions are national emissions that have been adjusted for trade. This map denotes whether a\ncountry's average per capita emissions are above or below the value of global per capita emissions.\n\nNodata Below global equity Above global equity\nTE\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-by-fuel-line.png",
+                "extracted_text": "CO, emissions by fuel or industry, World\n\n16 billion t\n\nCoal\n\n14 billion t\noil\n\n22 billion t\n\n10 billion t\n\n8billion t Gas\n\n6 billion t\n\n4 billion t\n\n2billion t\nCement\nOther industry\n\not - Z Faring\n1750 1800 1850 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co-emissions-by-sector.png",
+                "extracted_text": "ir World\n\nCO, emissions by sector, World inData\n\n18 billion t\n\nElectricity and heat\n\n16 billion t\n14 billion t\n12 billion t\n20billion t\nBbillion t Transport\nbbillion ¢ Manufacturing and construction\n4 billion t\nBuildings\nic\nrv\n2billion € Land-use change and forestry\nAviation and shipping\not Other fuel combustion\n1990 195 2000 2005 2010 2015 2022 — Fugitive emissions\nData source: Climate Watch (2025) urWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Land-use change emissions can be negative."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co-emissions-embedded-in-global-trade.png",
+                "extracted_text": "CO, emissions embedded in trade, 2023\n\nNet import-export balance in tonnes of CO; per year. Positive values (red) represent net importers of CO2.\nNegative values (blue) represent net exporters of CO2.\n\nNo data -300 million t -100 million t- -0 million t ot 30 million t 100 million t 300 milion t\nGe LT\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-fossil-land.png",
+                "extracted_text": "CO, emissions from fossil fuels and land-use change\n\n‘Our World\ninData\n\nCarbon dioxide emissions from fossil fuels and land-use change, measured in tonnes per year.\n\n[i Land-use change ll Fossil fuels and industry\nUnited States\nope\napt\n26\n\nor\n\n1850 1880 1900 1920 1940 1960 1980 2000 2024\n\nChina\n\nor\n\n1850 1880 1900 1920 1940 1960 1980 2000 2028\n\nBrazil\n3B\n2B\n\net\n\n‘50\n\n1880 1900 1920 1940 1960 1980 2000 2024\n\nData source: Global Carbon Budget (2025)\n\nUnited Kingdom\n\ncomet\noom\n2oor\not\n16501880 1900 1920 1940 1960 1980 2000 2024\nGermany\nBt\nsoon\not\neso 1880 1900 1920 19401960 1980-2000 7024\nIndonesia\nae\net\not\n‘e50 1880 1900 1920 1940 1960 1980 2000 2024\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Emissions from land-use change can be positive or negative depending on whether carbon is emitted or sequestered,"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-fossil-plus-land-use.png",
+                "extracted_text": "ir World\n\nCO, emissions from fossil fuels and land-use change, World ase\n\nCarbon dioxide emissions from fossil fuels and land-use change, measured in tonnes per year.\n\n50 billion t\nTotal (fossil fuels and land-use change)\n\n40 billion t\nFossil fuels\n\n20 billion t\n\n20 billion t\n\n10 billion t\nLand-use change\n\not\n1850 1880 1900 1920 1940 1960 1980 2000 2024\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Emissions from land-use change can be positive or negative depending on whether carbon is emitted or sequestered."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-per-capita-marimekko.png",
+                "extracted_text": "CO, emissions per capita, 2024\n\nThe width of each bar shows countries scaled by population size. The height of each bar measures tonnes of\nper capita carbon dioxide (CO,) emissions from fossil fuels and industry.\n\n[ME North America [lf South America [Africa [Europe [ll Asia [ll Oceania\n\nPopulation (people)\n0 tillion 2 billion 3 billion 4 billion 5 billion 6 billion Tbillion 8 billion\n40t\n\n35t\n30t\n25t\n20t\n15t\n10t\n\n5t\n\noe\n\ns #2 ° s\n\ns 3 $s\nSF & es\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-vs-gdp.png",
+                "extracted_text": "CO, emissions per capita vs. GDP per capita, 2022\n\nThis measures CO, emissions from fossil fuels and industry only - land-use change is not included. GDP per\ncapita is adjusted for inflation and differences in living costs between countries.\n\nPer capita emissions (tonnes per person; plotted on a logarithmic axis)\n\n20t\n10t\nst\n. . - : Sweden\nstindia, gndoRBid pssst\n2t forth Korea weg Beams\nSyria ‘ 7e\nit Zimbabwe Sri Lanka\nost .\na @ Jahzania\n© Aighanistan\no2t\n+ picer £94 gfthiona\noat 3\n+ + QRCongo\n$1,000 $2,000 $5,000 $10,000 $20,000 $50,000 $100,000\n\nGDP per cay\n\ninternational-$ in 2011 prices; plotted on a logarithmic\n\nir World\ninData\n\n1 North America\n1 South America\nAfrica\n\n1 Europe\nAsia\n\n1 Oceania\n\n143,\n‘000\nCircles sized by\nPopulation\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024); Bolt and van Zanden ~ Maddison Project Database\n\n2023\nNote: GDP per capita is expressed in international-$ at 2011 prices.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-per-capita-vs-renewable-electricity.png",
+                "extracted_text": "CO, emissions per capita vs. share of electricity generation from\n\nrenewables, 2024\nCarbon dioxide (CO,) emissions are measured in tonnes per person. Renewables include solar, wind, hydropower,\nbioenergy, geothermal, wave and tidal.\n\nPer capita emissions (tonnes per person)\n\n40 t Qatar North America\nWm South America\nArica\n3st Europe\nAsia\ngot 8 Oceania\nKuwait\n\n25 Trinidad and Tobago\nSaudi Abia\n\n20t\nOman\nit * feazakhstan Sustralia Canada\n. South Korea Luxembourg, Iceland,\n200° gran .\ne g2pan—® Belgium\n. 0 ens erlang — Estonia usta\nse gilded fegpaign ee, praentng “poftinia Se | ohile eo\n° e° oe icambod Peru colortbia® =e | Brau\nsngladest>  Nigevia famosa, oem g . ‘\nor «\n20% 40% 60% 80%\n\nShare of electricity from renewables\n\nData source: Global Carbon Budget (2025) and other sources (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-mitigation-15c.png",
+                "extracted_text": "CO, reductions needed to keep global temperature rise below 1.\n\nAnnual emissions of carbon dioxide under various mitigation scenarios to keep global average temperature rise\nbelow 1.5°C. Scenarios are based on the CO, reductions necessary if mitigation had started - with global\nemissions peaking and quickly reducing - in the given year.\n\n45 billion t\n\n40 billion t\n\n35 billion t\n\n30 billion t\n\n25 billion t\n\n20 billion t\n\n15 billion t\n\n10 billion t\n\n5 billion t\n\not\n\n1980 2000 2020 2040 2060 2080 2100\n\nData source: Robbie Andrew (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nNote: Carbon budgets are based on a >66% chance of staying below 1.5°C from the IPCC’s SR15 Report."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-mitigation-2c.png",
+                "extracted_text": "CO, reductions needed to keep global temperature rise below 2°C\n\nAnnual emissions of carbon dioxide under various mitigation scenarios to keep global average temperature rise\nbelow 2°C. Scenarios are based on the CO; reductions necessary if mitigation had started - with global\nemissions peaking and quickly reducing - in the given year.\n\n50 billion t\n40 billion t\n20 billion t\n\n20 billion t\n\n10 billion t\not\n1980 2000 2020 2040 2060 2080 2100\nData source: Robbie Andrew (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Carbon budgets are based on a >66% chance of staying below 2°C from the IPCC’s R15 Report."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-income-level.png",
+                "extracted_text": "Carbon dioxide emissions by income level, 1980 to 2024\n\nGlobal carbon dioxide (CO;) emissions, by World Bank income group.\n\n40 billion t\n35 billion t\n\nHigh-income\n30 billion t countries\n25 billion t\n\n20 billion t\n15 billion t Upper-middle-income\ncountries\n\n10 billion t\n\n5 billion t\n\nLower-middle-income\ncountries\n\notf 7 ; ;\n1980 1990 2010 2020 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/carbon-emission-intensity-vs-gdp-per-capita.png",
+                "extracted_text": "Carbon emission intensity vs. GDP per capita, 2023 Data\n\nCarbon emission intensity is measured in kilograms of CO, per dollar of GDP. Emissions from fossil fuels and\nindustry are included, but land-use change emissions are not. GDP per capita is adjusted for inflation and\ndifferences in living costs between countries.\n\nCarbon intensity (kg per 2021 PPP $ of GDP)\n\nus I North America\n1m South America\nmi Africa\n08 kg Europe\nAsia\nGinidad and Tobago Oceania\n0.6 kg\noe Kuwait\n3. 205 Ghina Bahrain Qatar,\nes semoa Iraq Bosnia and Herg,\n‘eiribati oe feria | ctarus o fbsthlia\no2kg Liberia, © Se 6 ot\nBurundi Aighahistan Pep) \"2 Moatiak nti ele\nee ORCongo tote 8 Belize oF oe & PM ME Saermida, , 0\nokg ep RCongo © Micronesia (country) : *\n\n$1,000 $2,000 $5,000 $10,000 $20,000 $50,000 $100,000\nGDP per capita (international-$ in 2021 prices; plotted on a logarithmic axis)\n\nData source: Joint Research Centre (European Commission) and International Energy Agency (IEA), via World Bank (2025); Eurostat,\nOECD, IMF, and World Bank (2025)\n\nNote: GDP per capita is expressed in international-$ at 2021 prices.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-per-unit-energy.png",
+                "extracted_text": "Carbon intensity of energy production, 2024\n\nAmount of carbon dioxide emitted per unit of energy production, measured in kilograms of CO, per\nkilowatt-hour.\n\nNodata 0 on 0.2 03 04 05\nyD Oe\n\nData source: Global Carbon Budget (2024); U.S. Energy Information Administration (2023); Energy Institute - Statistical Review of World\nEnergy (2024)\n\n‘OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/carbon-intensity-vs-gdp.png",
+                "extracted_text": "ir World\n\nCarbon intensity vs. GDP per capita, 2024 inData\n\nCarbon intensity represents the quantity of CO, emitted per unit of energy consumption - it's measured in\nkilograms of CO, emitted per kilowatt-hour of energy. GDP per capita is adjusted for inflation and differences in\nliving costs between countries.\n\nCarbon intensity (kilograms per kilowatt-hour)\n\ndea Skazakhstan North America\n03 . 1m South America\ndrdia mi Africa\n° © Alzeria Europe\n0.25 Morocco . fhina Jurkey Kuwait Asia\neEeypt * . ’ Australia Oceania\nog orld Malaysia © Saudi Arabia\noeakison — Baneladesh Ecuador ‘Mexico ° gepan\nee preentina * créftia, | Germany Weta,\nColombia chile\nos . ° we Austria\nBeall e '\non (Switzerland\nNorway\n0.05 .\n°\n$10,000 $20,000 $50,000 $100,000\nGDP per capita (international-$ in 2021 prices; plotted on a logarithmic axis)\nData source: Global Carbon Budget (2025) and other sources OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: GDP per capita is expressed in international-$ at 2021 prices."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-intensity.png",
+                "extracted_text": "Carbon intensity: CO, emissions per dollar of GDP, 2022\n\nKilograms of CO, emitted per dollar of GDP. Fossil fuel and industry emissions are included. Land-use change\nemissions are not included. GDP data is adjusted for inflation and differences in living costs between countries.\n\nOke/$ 0.2 ke/$ 1ke/$\nNo data 0.1 kg/$ 0.5 kg/$\n>\n\nData source: Global Carbon Budget (2025); Bolt and van Zanden - Maddison Project Database 2023\nNote: GDP data is expressed in international-$ at 2011 prices.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-and-gdp.png",
+                "extracted_text": "Change in CO, emissions and GDP nD\n\nConsumption-based emissions are national emissions that have been adjusted for trade. This measures fossil\nfuel and industry emissions. Land-use change emissions are not included.\n\nIEGDP [CO; emissions Ij Consumption-based CO, emissions\n\n‘Sweden United Kingdom United States\n150%\n\n+100%\n+50%\n10%\n\n50%\n\n1990 2000 2005 2010 2015 2024 '1990 «2000 2005 2010 2015 «2024 1990 ©2000 2005-2010 2015 «2024\n\nFrance Germany European Union (27)\n450%\n\n+100%\n+50%\n10%\n\n50%\n\n1990 2000 2005 2010 2015 2024 ‘1990 «2000 2005 2010 2015 «20241990 ©2000 «2005 2010 2015 «2024\nData source: Eurostat, OECD, IMF, and World Bank (2025); Global Carbon Budget (2025)\n\nNote: GDP is measured in international-$ at 2021 prices to account for inflation and differences in living costs between countries.\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-and-gdp-per-capita.png",
+                "extracted_text": "Change in per capita CO, emissions and GDP nD\n\nConsumption-based emissions include those from fossil fuels and industry. Land-use change emissions are not\nincluded. GDP per capita is adjusted for inflation and differences in living costs between countries.\n\nIEGDP per capita [J CO. emissions per capita [ll Consumption-based CO, emissions per capita\n\nUnited Kingdom France Germany\n\n440%\n20%\n40%\n20%\n40%\n\n1990 2000 2005 2010 2015 ©2024-1990 ©2000-2005 2010 2015 2024 1990 ©» 2000 2005 2010 2015 2024\n\n‘Sweden United States Finland\n190%\n160%\n40%\n20%\n\n1990 2000 2005 2010 2015 ©2024-1990 ©2000 2005 2010 2015 2024 1990 ©» 2000 2005 2010 2015 2028\n\nData source: Eurostat, OECD, IMF, and World Bank (2025); Global Carbon Budget (2025); Population based on various sources (2024)\nNote: GDP per capita is expressed in international-$ at 2021 prices.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-and-gdp-long-term.png",
+                "extracted_text": "Change in per capita CO, emissions and GDP, World\n\nThis measures fossil fuel and industry emissions. Land-use change emissions are not included.\n\n++180% GDP per capita\n++160%\n++140%\n+120%\n++100%\n+80%\n+60%\n+40%\n+20% ‘CO; per capita\n\n40% 7\n1970 1980 1990 2000 2010 2024\n\nData source: Bolt and van Zanden ~ Maddison Project Database 2023; Global Carbon Budget (2025); Population based on various sources\n(2024)\n\nNote: GDP is adjusted for inflation.\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-co2-emissions.png",
+                "extracted_text": "Consumption-based CO, emissions, 2023\n\nConsumption-based emissions include those from fossil fuels and industry. Land-use change emissions are not\nincluded.\n\nNodata Ot 50 million t 100 million t 200 million t 500 milliont 1billiont — 2billiont —Sbilliont\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-co2-per-capita-vs-gdppc.png",
+                "extracted_text": "Consumption-based CO, emissions per capita vs. GDP per capita,\n2023\n\nConsumption-based emissions are measured in tonnes per person. They are territorial emissions minus emissions\nembedded in exports, plus emissions embedded in imports. GDP per capita is adjusted for inflation and differences in\nliving costs between countries.\n\n‘Consumption-based emi\n\n30\n\n25t\n\n20t\n\n15\n\n10t\n\nSt\n\nowe\n\nions per capita (tonnes per person)\nSingapore\n\nMalta tay\n\nUnited Arab Emirates,\n\nSaudi Arabia\nee\n\nman United States\n° South Korea |\n\n. China + GUSS!® Germany\n\no .@\nIran . . .\n© + Mexico wine¥ eg B+\nIndia oe sia@®,@ * Urubuay\ni o gpakistan Bangladesh 0\n\nMozambique, Ethioniz, ++ $ @ ve =\n\n$2,000 $5,000 $10,000 $20,000 $50,000 $100,000\nGDP per capita (international-$ in 2021 prices; plotted on a logarithmic axis)\n\nir World\ninData\n\nNorth America\n1 South America\nAfrica\nEurope\nAsia\nOceania\n\na3,\n‘00\n\nCircles sized by\nPopulation\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024); Eurostat, OECD, IMF, and World Bank (2025)\nNote: GDP per capita is expressed in international-$ at 2021 prices.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-based-carbon-intensity.png",
+                "extracted_text": "Consumption-based carbon intensity, 2022\n\nCarbon intensity measures the kilograms of CO, emitted per unit of GDP. Consumption-based emissions\ninclude those from fossil fuels and industry. Land-use change emissions are not included.\n\nOkg/$ 0.2 ke/$ 0.4 ke/$ 0.6 kg/$\nNo data 0.1 ke/$, 0.3 ke/$ 0.5 ke/$ 0.7 ke/$\n\nData source: Global Carbon Budget (2025); Bolt and van Zanden - Maddison Project Database 2023\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-vs-production-co2-per-capita.png",
+                "extracted_text": "Consumption-based vs. territorial CO, emissions per capita, 2023 ries\nConsumption-based emissions include those from fossil fuels and industry. Land-use change emissions are not\nincluded. Countries above the diagonal line are net importers of CO,.\nConsumption-based emissions (tonnes per person; plotted on a logarithmic axis)\nSot Latest income group\nSingapore Low-income countries\nMalta furwalt « 1 Lower-middle-income\n20t . jum’ ~ United States countries\nBelgium . 1 Upper-middle-income\n. ry . countries\n10t China Kazakhstan |B High-income countries\n16%\nst os,\nCircles sized by\nShare of world\nof\not eo population\nNera! Guatemala]\nat fe 9 Gite\no, Nigeria\nose Tanzania\neo\nRwanda Burkina Faso\nO2t zanda\nO1t it 1ot\n\nTerritorial emissions (tonnes per person; plotted on a logarithmic axis)\n\nData source: Global Carbon Budget (2025) and other sources (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/contribution-temp-rise-degrees.png",
+                "extracted_text": "Contribution to global mean surface temperature rise, 1851 to 2024\n\nThe global mean surface temperature change as a result of a country or region's cumulative emissions of three\ngases - carbon dioxide, methane, and nitrous oxide.\n\n0s %C United States\n025°C\nChina\nEuropean Union (28)\n02°C\n015°C\noc\nBrazil\nIndia\n0.05 °C\nCanada\nAustralia\norc —— Sri Lanka\n1851 1880 1900 += 1920 1940S 1960-1980» 2000-2024\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: This does not include cooling impacts from sulphur dioxide and aerosols, so the net warming can be lower."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/contribution-to-temp-rise-by-gas.png",
+                "extracted_text": "Contribution to global mean surface temperature rise by gas, World,\n1851 to 2024\n\nThe global mean surface temperature change as a result of a country or region's cumulative emissions of three gases ~\ncarbon dioxide, methane, and nitrous oxide.\n\n18°C\n\n16°C Nitrous oxide (NO)\n\n14°C Methane (CH,)\n\n1.2°C\n\n1°C\n\n08°C\n\nCarbon dioxide\n\n06°C (co,)\n\n04°C\n\n02°C\n\norc\n\n1851 1880 1900 1920 1940 1960 1980 2000 2024\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nNote: This does not include cooling impacts from sulphur dioxide and aerosols, so the net warming can be lower."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co-emissions.png",
+                "extracted_text": "ir World\n\nCumulative CO, emissions inData\n\nRunning sum of CO, emissions produced from fossil fuels and industry since the first year of recording,\nmeasured in tonnes. Land-use change emissions are not included.\n\n500 billion t\nUnited States\n\n400 billion t\n\n300 billion t European Union (27)\nChina\n\n200 billion t\n\n100 billion t\nUnited Kingdom\nIndia\nCanada\nSouth Africa\n\not - = Brazil\n1750 1800 1850 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-fuel.png",
+                "extracted_text": "Cumulative CO, emissions by source, World\n\nOther industr\n1.8 trillion t ry\n\nCement\nFaring\n\n16 trillion t Cas\n\n1.4 trillion t\n\n1.2 trillion t ow\n\n1 trillion t\n\n£800 billion t\n\n600 billion t\n\n400 billion t Coal\n\n200 billion t\n\not\n1750 1800 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-emissions-region.png",
+                "extracted_text": "Cumulative CO, emissions by world region\n\nCumulative carbon dioxide (CO,) emissions by region from the year 1750 onwards. This measures CO,\nemissions from fossil fuels and industry only. Land-use change emissions are not included.\n\n100%\n\nOceania\nSouth America\nNorth America\n(excl. USA)\n\nAsia (excl. China\nand India)\n\nUnited States\n\nEuropean Union\n(27)\n\nEurope (excl\nEU-27)\n\n0%\n1750 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-cement.png",
+                "extracted_text": "Cumulative CO, emissions from cement, 2024\n\nCumulative emissions of carbon dioxide (CO,) from cement since the first year of available data, measured in\ntonnes.\n\nNodata Ot  100milliont 300 milliont 1billiont — 3billiont 10 billiont\nt\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-coal.png",
+                "extracted_text": "Cumulative CO, emissions from coal, 2024\n\nCumulative emissions of carbon dioxide (CO.) from coal since the first year of available data, measured in\ntonnes.\n\not 30 million t 300 million t 3 billion t 30 billion t\nNo data 10 million t 100 million t Lbillion t 10 billion t 100 billion t\n\nI\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-flaring.png",
+                "extracted_text": "Cumulative CO, emissions from flaring, 2024\n\nCumulative emissions of carbon dioxide (CO.) from flaring since the first year of available data, measured in\ntonnes.\n\nNo data Ot 10 million 30milliont 100 million t 300 million t 1 billion t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-gas.png",
+                "extracted_text": "Cumulative CO, emissions from gas, 2024\n\nCumulative emissions of carbon dioxide (CO.) from gas since the first year of available data, measured in\ntonnes.\n\nNodata Ot  100milliont 300 milliont ‘billiont  3billiont 10billiont —30billion t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-land-use.png",
+                "extracted_text": "Cumulative CO, emissions from land-use change, 2024\n\nEmissions from land-use change can be positive or negative depending on whether these changes emit\n(positive) or sequester (negative) carbon.\n\nNo data ot t billion 10 billion t 30 billion t 100 billion t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-oil.png",
+                "extracted_text": "Cumulative CO, emissions from oil, 2024\n\nCumulative emissions of carbon dioxide (CO.) from oil since the first year of available data, measured in\ntonnes.\n\nNodata Ot  100milliont 300 milliont 1billiont  3billiont —10billiont 30billiont 100billiont\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co-emissions-from-other-industry.png",
+                "extracted_text": "Cumulative CO, emissions from other industry, 2024\n\nCumulative emissions of carbon dioxide (CO,) from other industry sources since the first year of available data,\nmeasured in tonnes.\n\nNodata Ot  100milliont 200 million t 500 million t 1 billion t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/cumulative-co2-including-land.png",
+                "extracted_text": "Cumulative CO, emissions including land-use change, 2024\n\nEmissions include those from fossil fuels and industry, and land-use change. They are measured as the\ncumulative total since 1850, in tonnes.\n\nNo data ot Lbilliont —3billiont 10billiont 30billiont 100 billion t 300 billion t\nelm\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Emissions from land-use change can be positive or negative depending on whether carbon is emitted or sequestered,"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/emissions-weighted-carbon-price.png",
+                "extracted_text": "Emissions-weighted carbon price, 2024\n\nThe emissions-weighted carbon price is calculated for the whole economy by multiplying each sector's (e.g.\nelectricity, or road transport) carbon price by its contribution to a country's carbon dioxide emissions.\n\nNo data No carbon $1 $2 $5 $10 $20 $50\nZz\nData source: Dolphin and Merkle (2024) (QurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Only countries with a carbon tax at the national level are included. Prices are expressed in constant 2019 US$ per tonne of carbon\ndioxide-equivalents."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/weighted-carbon-price-ets.png",
+                "extracted_text": "Emissions-weighted carbon price in emissions trading systems, 2024\n\nThe emissions-weighted carbon price in emissions trading systems (ETS) is calculated for the whole economy\nby multiplying each sector's (e.g. electricity, or road transport) carbon price by its contribution to a country's\ncarbon dioxide emissions.\n\nmar 53\n\nNo data No trading system $1 $2 $5 $10 $20\nZZ\n\nData source: Dolphin and Merkle (2024)\nNote: Yearly prices, expressed in constant 2019 US$ per tonne of carbon dioxide-equivalents, are either averages of daily allowances, or\nallowance-weighted averages of clearing prices in all auctions held within that year.\n\n(QurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/food-emissions-life-cycle.png",
+                "extracted_text": "Global emissions from food by life-cycle stage, Total GHGs\n\nEmissions from the food system are broken down by their stage in the life-cycle, from land use and on-farm\nproduction through to consumer waste. Emissions are measured in tonnes of carbon dioxide-equivalents.\n\n18 billion t\n\nConsumer waste\n\n‘Consumer energy\n16 billion t (eg. cooking)\n\n14 billion t\n\nFood processing\n\n12 billion t\n\n10 billion t .\nAgricultural\nproduction\n\n8 billion t\n6 billion\nbillion\nLand use\n\n2billion\n\n1990 1995 2010 2015\n\nData source: Crippa et al. (2021) (OurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/global-warming-by-gas-and-source.png",
+                "extracted_text": "Global warming contributions by gas and source, World, 1851 to 2024\n\nThe global mean surface temperature change as a result of the cumulative emissions of three gases - carbon\ndioxide, methane, and nitrous oxide.\n\n18°C\nN.0: fossil\n16°C N,O: agriculture\nand land\nCH fossil\n14°C\nCHe: agriculture\nand land\n12°C\nac\n08°C CO: fossil\n06°C\n04°C\n& CO»: agriculture\noere and land\norc\n\n1851 1880 1900 1940 1960 1980 2000 2024\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nNote: This does not include cooling impacts from sulphur dioxide and aerosols, so the net warming can be lower."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/warming-fossil-fuels-land-use.png",
+                "extracted_text": "Global warming contributions from fossil fuels and land use, 1851 to\n\n2024\n\nGlobal mean surface temperature change driven by a country or region's cumulative fossil-fuel and land-use change\nemissions of three gases - carbon dioxide, methane, and nitrous oxide.\n\n[Mi Agriculture and land use lj Fossil fuels and industry\n\nWorld United Kingdom Brazil\no08¢\nons\nose\noa\"\norc orc\nes 19001940 2024 es 19001940\nUnited States Australia\n025°\n02sec owe\n002\"\none oas-c\noo1se\noss‘\noie oor\nose 0008¢\n\norc orc\n\njest 19001940\n\n1900 1940-1980 2024\n\njest 1900 194019802024\n\nData source: Jones et al. (2025) OurWorldinData.org/co2-and-greenhouse-gas-er\nNote: This does not include cooling impacts from sulphur dioxide and aerosols, so the net warming can be lower.\n\nissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/global-warming-potential-of-greenhouse-gases-over-100-year-timescale-gwp.png",
+                "extracted_text": "Global warming potential of greenhouse gases relative to CO2\n\nGlobal warming potential measures the relative warming impact of one unit mass of a greenhouse gas relative\nto carbon dioxide over a 100-year timescale.\n\nSuphurheratuone GF) PO mene\nmeee) | me\n\nNitrous oxide (N.O) | 273\n\nHFC-152a (CH,CHF;) | 164\n\nMethane (CH,) | 27.9\n\nCarbon dioxide (CO,) 1\n\nData source: IPCC (2021) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/contributions-global-temp-change.png",
+                "extracted_text": "Global warming: Contributions to the change in global mean surface\ntemperature, 1851 to 2024\nThis is shown as a country or region's share of the global mean surface temperature change as a result of its cumulative\n\nemissions of three gases - carbon dioxide, methane, and nitrous oxide.\n30%\n25%\n20%\nUnited States\n15%\nChina\nEuropean Union (28)\n10%\nRussia\nBrazil\n5%\nIndia\nUnited\n0%\n1851 1880 1900 1920-1940 1960 1980-2000 2024\nData source: Jones et al. (2025) OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Cooling effects of sulphur dioxide and aerosols are not included ~ this means the net impact for some countries can be negative,\nMethane and nitrous oxide are included using the GWP” approach,"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-emissions-by-gas.png",
+                "extracted_text": "Greenhouse gas emissions by gas, World, 1850 to 2024\n\nGreenhouse gas emissions from all sources, including agriculture and land-use change. They are measured in\ntonnes of carbon dioxide-equivalents over a 100-year timescale.\n\n60 billion t\nNitrous oxide (N:O)\n50 billion t\nMethane (CH,)\n40 billion t\n30 billion t\nCarbon dioxide\n20 billion t (co.)\n10 billion t\n\not\n1850 1880 1900 1940 1960 1980 2000 ©2024\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-emissions-by-sector-stacked.png",
+                "extracted_text": "s issions . . 2 on\nGreenhouse gas emissions by sector, World, 1990 to 2022\n\nGreenhouse gas emissions are measured in tonnes of carbon dioxide-equivalents over a 100-year timescale.\nLand-use change emissions are not included.\n\n50 billion t Other f\nAviation and\nshipping\nWaste\n\n40 billion t\nIndustry\nFugitive emissions\n\n30 billion t\n\nManufacturing and\nconstruction\n\n20 billion t Transport\n\n10 billion t\nElectricity and heat\n\not\n\n1990 1995 2010 2015 2022\n\nData source: Climate Watch (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/emissions-from-food.png",
+                "extracted_text": "Greenhouse gas emissions from food systems, 2015\n\nEmissions are measured in tonnes of carbon dioxide-equivalents.\n\nNo data Ot 10 milliont 30 milliont 100 million t 300 million t 1 billion t\n\nData source: Crippa et al. (2021) (QurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-per-protein-poore.png",
+                "extracted_text": "Greenhouse gas emissions per 100 grams of protein\n\nGreenhouse gas emissions are measured in kilograms of carbon dioxide-equivalents.\n\nBet (et 2929 is\nLamb & Mutton Si 19.85 ke\nPrawns (farmed) Si 19.19 ke\nBeef (dairy herd) SS 16.87 kz\nCheese NT 10.52 ks.\nMik SI 9.5 ke\nPig Meat IN 7.61 ke\nFish (farmed) I 5.98 ke\nPoultry Meat INI 5.7 ke\nEggs MI 4.21 ke\nGrains I 2.7 ke,\nGroundnuts [iJ 1.23 kg\nOther Pulses fff 0.84 kg\nPeas 0.44 kg\n\nNuts | 0.26 kg,\n\nData source: Poore and Nemecek (2018) (QurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-kcal-poore.png",
+                "extracted_text": "Greenhouse gas emissions per 1000 kilocalories\n\nGreenhouse gas emissions are measured in kilograms of carbon dioxide-equivalents.\n\nBeef (beef herd)\nPrawns (fared) En 26.09 ke\nLamb & Mutt) i 12.53 ke\n\nBeef (dairy herd) 12.2 kg\nTomatoes a 11 kg\nFish (farmed) ET 7.61 ke\nCheese TNE 6.17 kg\nPoultry Meat ET 5.34 kg\nMilk SN 5.25 ke\nPig Meat SE 5.15 ke\n\nEggs MI 3.24 kg\nBrassicas MINN 3 ke\nBananas Mill 1.43 ke\n1.36 kg\nMM 1.22kg\nMm 1.21kg\nRoot Vegetables lll 1.16 ke\n\nOatmeal Ill 0.95 kg\n0.9 kg\n\nPotatoes ll 0.63 kg\nWheat & Rye Ill 0.59 kg\nGroundnuts ll 0.56 kg\nMaize 0.38 kg,\n\nPeas § 0.28 kg\nNuts | 0.07 kg,\n\nData source: Poore and Nemecek (2018)\n\n(QurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-per-kg-poore.png",
+                "extracted_text": "Greenhouse gas emissions per kilogram of food product\n\nGreenhouse gas emissions are measured in kilograms of carbon dioxide-equivalents. This means non-CO;\ngases are weighted by the amount of warming they cause over a 100-year timescale.\n\nBeet (beet herd) i 99.48 ks\n\nLamb & Mutton is 39.72 ke\nBeef (dairy herd) I 23.3 ke\nPrawns (farmed) SS 26.87 kz\nCheese SNE 23.88 kg\nPig Meat SN 12.31 ke\nPoultry Meat SN 9.87 ke\nEggs MM 4.67 ke\nRice MMM 4.45 ks\nMilk 3.15 kg.\nTomatoes J 2.09 kg\nMaize ff 1.7 kg\nWheat & Rye [ff 1.57 kg\nPeas ff 0.98 kg\nBananas J] 0.86 ke\nPotatoes | 0.46 kg\nNuts | 0.43 kg,\n\nData source: Poore and Nemecek (2018)\n\n(OurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/imported-or-exported-co-emissions-per-capita.png",
+                "extracted_text": "Imported or exported CO, emissions per capita, 2023\n\nThis measures the net import-export balance in tonnes of CO, per capita. Positive values indicate net\nimporters of CO;. Negative values indicate net exporters of CO;.\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/kaya-identity-co2.png",
+                "extracted_text": "Kaya identity: drivers of CO, emissions, World Data\n\nPercentage change in the four parameters of the Kaya Identity, which determine total CO, emissions.\nEmissions from fossil fuels and industry are included. Land-use change emissions are not included.\n\n+250%\nCO, emissions\n+200%\nGDP per capita\n+150%\nPopulation\n+100%\n+50%\n+0%\n‘Carbon intensity (CO; / energy)\n“50% Energy intensity (Energy / GDP)\n1965 1980 1990 2000 2010 2024 Carbon intensity (COs / $)\nData source: Global Carbon Budget (2025) and other sources (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: GDP per capita is measured in 2011 international-$ (PPP). This adjusts for inflation and cross-country price differences."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/life-expectancy-at-birth-vs-co-emissions-per-capita.png",
+                "extracted_text": "ir World\ninData\n\nLife expectancy at birth vs. CO, emissions per capita, 2023\n\nAverage life expectancy at birth, measured in years across both sexes, versus carbon dioxide (CO) emissions\nper capita, measured in tonnes per person.\n\nLife expectancy at birth\n\n85 years I North America\n1m South America\n(fatoe Islands mi Africa\n80 years fa Eurove\nGuam Asia\n75 years® Bangladesh 1 Oceania\nfmerican Samoa Carn\nJo _ SE anbctis *, (Greenland \\\n70 years Eritrea °* sevrepat ? Palau,\nafghanistan oe South Africa\n65 ore eAngbla\nyears Burundi, e Equatorial Guinea\nFundy © Togo é\ne Seer taiiBenh\n60 years\n* Central African Republic\nChad cen\n55 years é Nigeria\n50 years\nort ot at tot\n\nCO; emi\n\nions per capita (tonnes per capita; plotted on a logarithmic axis)\n\nData source: UN, World Population Prospects (2024); Joint Research Centre (European Commission) and International Energy Agency\n(IEA), via World Bank (2025)\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/methane-emissions.png",
+                "extracted_text": "Methane emissions, 2024\n\nMethane (CH,) emissions are measured in tonnes of carbon dioxide-equivalents. Emissions from fossil fuels,\nindustry and agricultural sources are included.\n\nNo data Ot 10 million 30milliont 100 million t 300 million t 1 billion t\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/methane-emissions-by-sector.png",
+                "extracted_text": "ir World\n\nMethane emissions by sector, World inData\n\nMethane (CH,) emissions are measured in tonnes of carbon dioxide-equivalents.\n\nbillion t Agriculture\n\n3.5 billion t\n\nFugitive emissions\n\n3 billion t\n2.5 billion t\n2billion t\nWaste\n1.5 billion t\n1 billion t Buildings\nLand-use change and forestry\nTransport\n\n500 million | Manufacturing and construction\n\nOther fuel combustion\nIndustry\not =, Electricity and heat\n1990 1995 2000 2005 2010 2015 2022 | Aviation and shipping\n\nData source: Climate Watch (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/monthly-co2-emissions-from-international-aviation.png",
+                "extracted_text": "Monthly CO, emissions from all commercial passenger flights\nIncludes emissions from both domestic and international aviation. Domestic aviation represents flights which\n\ndepart and arrive within the same country, International aviation emissions are assigned to the country of\ndeparture.\n\nMAfrica Ml Oceania [South America [Asia Ml North America [lj Europe\n\nMonthly CO, emissions from international aviation Monthly CO, emissions from domestic aviation\nsot\n40m t\n3omt\n2oMt\ntot\n\not\n\nJan 15, 2019 Jun4,2021 Oct 17, 2022 Jan 15, 2019 Jun4,2021 Oct 17,2022 Dec 15,2024\n\nMonthly CO, total emissions from aviation\n\not\n\nJan 15, 2019 Jun4,2021  Oct17,2022 Dec 15,2024\n\nData source: OECD (2025) OurWorldinData.org/tourism | CC BY\nNote: Data on aviation emissions is missing for some countries, so actual global and regional emissions are higher. Regional emissions are\nshown to highlight trends over time and should not be compared"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/monthly-co2-emissions-from-international-and-domestic-flights.png",
+                "extracted_text": "Monthly CO, emissions from domestic and international commercial\npassenger flights, World\n\nDomestic aviation represents flights which depart and arrive within the same country. International aviation emissions are\nassigned to the country of departure.\n\n80 million t\n\n70 million t\n\n60 million t\n\nDomestic\n\n50 million t\n\n40 million t\n\n30 million t\n\nInternational\n\n20 million t\n\n10 million t\n\not\n\nJan 15, 2019 Jun 4, 2021 Oct 17, 2022 Dec 15, 2024\n\nData source: OECD (2025) OurWorldinData.org/tourism | CC BY\nNote: Data on aviation emissions is missing for some countries, so actual global and regional emissions are higher. Regional emissions are\nshown to highlight trends over time and should not be compared"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/nitrous-oxide-emissions.png",
+                "extracted_text": "Nitrous oxide emissions, 2024\n\nNitrous oxide (N,O) emissions are measured in tonnes of carbon dioxide-equivalents.\n\nNodata Ot A million t — 3 milliont 10 milliont 30 million t 100 million t 300 million t\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/nitrous-oxide-emissions-by-sector.png",
+                "extracted_text": "ir World\n\nNitrous oxide emissions by sector, World inData\n\nNitrous oxide (N,O) emissions are measured in tonnes of carbon dioxide equivalents.\n\nAgriculture\n2billion t\n1.5 billion t\n1 billion t\nIndustry\nWaste\n500 million t Transport\n\nLand-use change and forestry\nElectricity and heat\n\nBuildings\n\nManufacturing and construction\nAviation and shipping\n\nFugitive emissions\n\n1990 1995 2000 2005 2010 2015 2022 Other fuel combustion\n\not\n\nData source: Climate Watch (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-emissions-from-domestic-aviation.png",
+                "extracted_text": "Per capita CO, emissions from domestic commercial passenger\nflights, 2024\n\nDomestic aviation represents flights which depart and artive within the same country.\n\nNodataOkg  2kg  5kg 10kg 20kg S0kg 100kg 200kg 500k\nZ, I\n\nData source: OECD (2025); Population based on various sources (2024) (OurWorldinData.org/tourism | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-fuel.png",
+                "extracted_text": "Per capita CO, emissions by fuel type, World, 2024\n\ncone fo:\n\nOther industry il 0.05 t\n\nri fos\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\n‘OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-region.png",
+                "extracted_text": "Per capita CO, emissions by region, 2023\n\nCarbon dioxide (CO,) emissions from fossil fuels and industry. Land-use change emissions are not included.\n\nPopulation (share of total)\n\n0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%\n\na\n\ns\n*\ns\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\n‘OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-sector.png",
+                "extracted_text": "Per capita CO, emissions by sector, World, 2022\n\nMeasured in kilograms per person per year.\n\nElectricity and heat\n\nManufacturing and construction PC 781 kg\nes , | 339 kg\nIndustry || 196 ke,\n\nLand-use change and forestry | 143 kg,\n\nR\n8\ng\nSI\n\nBui\n\nAviation and shipping Hi 141 kg\nOther fuel combustion i 73.3 kg\nFugitive emissions | 32.6 kg,\n\nData source: Climate Watch (2025); Population based on various sources (2024)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-by-source.png",
+                "extracted_text": "Per capita CO, emissions by source, 2024\n\nWiCoal MH Oil MGas MM Flaring [Cement [lj Other industry\n\nAustralia 53t 28t 14t\nUnited States 21t 63t 51t 14t\nChina ert\nJapan 3.1t 2.9 1.6t 78t\nSouth Africa oat\nGermany SEE 28 19 68t\nWorld EES 4a7t\nSpain 2.9¢ 12t | Eig\nUnited Kingdom 2. 18t 4st\n\nFrance 26t 0.94¢) aM\n\nIndonesia 29t\nBra 2st\n\nindia SG 22t\n\nPakistan [IMI] 0.72 t\n\nKenya ff 0.38 t\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-aviation.png",
+                "extracted_text": "Per capita CO, emissions from aviation, 2024\n\nAviation emissions include both domestic and international flights. International aviation emissions are\n\nallocated to the country of departure of each flight.\n\nNodata Okg  10kg 20kg — 50kg\n\nData source: OECD (2025), Population based on various sources (2024)\n\n100kg 200kg 500kg 1,000 kg\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-cement.png",
+                "extracted_text": "Per capita CO, emissions from cement, 2024\n\nAnnual emissions of carbon dioxide (CO,) from cement, measured in tonnes per person.\n\nNodata Ot O1t O2t O3t O4t oO5t\nt LD\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-coal.png",
+                "extracted_text": "Per capita CO, emissions from coal, 2024\n\nAnnual emissions of carbon dioxide (CO;) from coal, measured in tonnes per person.\n\nNodata Ot O1t O2t O5t it 2t\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nSt"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-domestic-aviation-vs-gdp.png",
+                "extracted_text": "Per capita CO, emissions from domestic aviation vs. GDP per capita,\n2024\n\nDomestic aviation represents flights which depart and arrive within the same country. GDP per capita is adjusted for\ninflation and differences in living costs between countries.\n\nPer capita CO, emissions from domestic aviation (kilograms)\n\n‘United States ml North America\nBm South America\n\n350 kg\nAfrica\nmE\n\n00K usta im Europe\n‘@ Oceania\n\n250 kg\n\n200 ke Norway\n\n© Ganada\n150 kg Bahamas\n100 ke Maldives\n° Marshall Islands\n? Stile |, % Frtice\n50 ke. P22 argent ee\nKiribati . . @ @ Denmark\nOke Afghanistan’. fastTimor, Angolablamaic® Alegria Azerbaiian, 2 gC? austria Qatar\n$2,000 $5,000 $10,000 $20,000 $50,000 $100,000\nGDP per capita (international-$ in 2021 prices; plotted on a logarithmic axis)\nData source: OECD (2025); Population based on various sources (2024); World Bank (2025) OurWorldinData.org/transport | CC BY\n\nNote: GDP per capita is expressed in international-$ at 2021 prices."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-domestic-aviation-vs-land-area.png",
+                "extracted_text": "Per capita CO, emissions from domestic aviation vs. land area, 2024 ute\nDomestic aviation represents flights which depart and arrive within the same country.\n\nPer capita CO, emissions from domestic aviation (kilograms)\n\nSoke United States” 1m North America\nSouth America\nAfrica\n800 ke Europe\nAustralia, Asia\n250 kg 1 Oceania\n200 kg Norway\nNew Zealand conada\n150 kg °\nBahamas\n100 kg\nbelie pan Russia,\nMaldives en .\n50k Gee Portugal | Stile\n8 . . ef ® Argentinas\nKiribati Cape Verde Penmarit Fiflapd ee peru\nOke 2 -adSbgugand Barbyd) « _Syonsy Sarmeniag hustings ius, arertniattny ancia\n100 km? 1,000 km* 10,000 km* 100,000 km* ‘million km? 10 million km*\n\nLand area (square kilometers; plotted on a logarithmic axis)\n\nData source: OECD (2025); Population based on various sources (2024); Food and Agriculture Organization of the United Nations\n\nNote: Seychelles has been excluded because it has very high domestic aviation emissions per capita, This is likely because it is made up of\nseveral isolated islands, receives a large number of tourists each year, and has a small native population.\n\nOurWorldinData.org/transport | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-flaring.png",
+                "extracted_text": "Per capita CO, emissions from flaring, 2024\n\nAnnual emissions of carbon dioxide (CO,) from flaring, measured in tonnes per person.\n\nNodata Ot  OO1t O02t OO5t O1t O2t O5t\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\n1t"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-gas.png",
+                "extracted_text": "Per capita CO, emissions from gas, 2024\n\nAnnual emissions of carbon dioxide (CO,) from gas, measured in tonnes per person.\n\nNodata Ot  O1t O2t OSt it 2t St 10\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-international-aviation.png",
+                "extracted_text": "Per capita CO, emissions from international aviation, 2024\n\nInternational aviation emissions are here allocated to the country of departure of each flight.\n\nNodataOkg 10kg 20kg S0kg —100kg.\n\n200kg —500kg 1,000kg 2,000 kg\n\nData source: OECD (2025), Population based on various sources (2024)\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co-emissions-from-international-flights-tourism-adjusted.png",
+                "extracted_text": "Per capita CO, emissions from international commercial passenger\nflights, tourism-adjusted, 2022\nInternational aviation emissions are allocated to the country of departure, then adjusted for tourism.\n\nNodata Okg  10kg 20kg S0kg 100kg 200kg 500kg 1,000 kg\n\nData source: OECD (2025); UNWTO (2024); Population based on various sources (2024) (OurWorldinData.org/tourism | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-international-flights-adjusted.png",
+                "extracted_text": "Per capita CO, emissions from international passenger flights,\ntourism-adjusted, 2022\nInternational aviation emissions are allocated to the country of departure, then adjusted for tourism.\n\nNodata Okg  10kg 20kg S0kg 100kg 200kg 500kg 1,000 kg\n\nData source: OECD (2025), UNWTO (2024), Population based on various sources (2024) (OurWorldinData.org/tourism | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-oil.png",
+                "extracted_text": "Per capita CO, emissions from oil, 2024\n\nAnnual emissions of carbon dioxide (CO;) from oil, measured in tonnes per person.\n\nNodata Ot at 2t 3t 4t St bt\nLTT\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-transport.png",
+                "extracted_text": "Per capita CO, emissions from transport, 2022\n\nMeasured in kilograms per person. International aviation and shipping emissions are not included.\n\nNodata Okg 50kg 100kg 200kg 500kg 1,000kg 2,000kg 5,000 kg\n\nData source: Climate Watch (2025); Population based on various sources (2024)\n\n(OurWorldinData.org/transport | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-including-land.png",
+                "extracted_text": "Per capita CO, emissions including land-use change, 2024\nEmissions include those from fossil fuels and industry, and land-use change. They are measured in tonnes.\n\nNo data\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nNote: Emissions from land-use change can be positive or negative depending on whether carbon is emitted or sequestered.\n‘OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-vs-average.png",
+                "extracted_text": "Per capita CO, emissions relative to the global average, 2024\n\nThis map denotes whether a country’s average per capita emissions are above or below the value of global per\ncapita emissions. This is based on territorial emissions, which don't adjust for trade.\n\nNodata Below global equity Above global equity\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-ghg-co2-excluding-land-use.png",
+                "extracted_text": "Per capita GHG emissions vs. per capita CO, emissions, 2024\n\nEmissions are measured in tonnes of carbon dioxide-equivalents. Emissions from land-use change and\n\nforestry are not included.\n\nPer capita greenhouse gas emissions (tonnes of CO, equivalents per person)\n\nir World\ninData\n\nSot Qatar North America\n1 South America\nAttica\n, Europe\n4ot Bahrain Asia\nfovea 1 Oceania\nBrunei\naot ‘\n(JFinidad and Tobago\naudi Arabia\nOman\n2ot\nAustralia\nLibya\ntot aq fafa\ntftanistan\noe\not tot 20t got 40t sot\n\nPer capita CO; emissions (tonnes per person)\n\nData source: Jones et al. (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-co2-per-capita.png",
+                "extracted_text": "Per capita consumption-based CO, emissions, 2023\n\nConsumption-based emissions are national emissions that have been adjusted for trade. It's production-based\nemissions minus emissions embedded in exports, plus emissions embedded in imports.\n\nNodata Ot 2t 4t 6t Bt 10t 12t  14t 16t_—18t\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-ghg-sector.png",
+                "extracted_text": "Per capita greenhouse gas emissions by sector, World, 2022\n\nPer capita greenhouse gas emissions are measured in kilograms of carbon dioxide-equivalents per person per\nyear.\n\nManufacturing and construction [i 786 ke\nAsriculture SS 758 i:\nFugitive emissions (IN 423 ke\nIndustry SG 294 ke\nWoste SI 237 ke\n\nLand-use change and forestry III) 162 ke\n\nAviation and shipping I 142 ke,\n\nOther fuel combustion fi] 75.3 ke\n\nData source: Climate Watch (2025); Population based on various sources (2024)\nNote: Land-use change emissions can be negative.\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-methane-emissions.png",
+                "extracted_text": "Per capita methane emissions, 2024\n\nPer capita methane emissions are measured in tonnes of carbon dioxide-equivalents per person per year.\n\n0 t/person 2 t/person 4 t/person 6 t/person 8 t/person\nNo data 1 t/person 3 t/person 5 t/person 7 t/person\n\nData source: Jones et al. (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-methane-sector.png",
+                "extracted_text": "Per capita methane emissions by sector, World, 2022\n\nMeasured in kilograms of carbon dioxide-equivalents per person per year.\n\n390 kg\n\nFugitive emissions\n\nWaste 218 kg\n\nes I 622%\n\nLand-use change and forestry fff 10.4 ke\n\nTransport ff 6.62 ke\nManufacturing and construction | 2.30 ke\nElectricity and heat | 1.86 kg\nOther fuel combustion | 1.82 kg\nIndustry | 1.82 ke\n‘Aviation and shipping 0.222 ke\n\nData source: Climate Watch (2025); Population based on various sources (2024)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-nitrous-oxide.png",
+                "extracted_text": "Per capita nitrous oxide emissions, 2024\n\nPer capita nitrous oxide emissions are measured in tonnes of carbon dioxide-equivalents per person per year.\n\n0 t/person 0.2 t/person 1 t/person\nNo data 0.1 t/person 05 t/person 2 t/person\n\nData source: Jones et al. (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-nitrous-oxide-sector.png",
+                "extracted_text": "Per capita nitrous oxide emissions by sector, World, 2022\n\nMeasured in kilograms of carbon dioxide-equivalents per person per year.\n\nLand-use change and forestry [fj 8.75 ke\nElectricity and heat [fj 7.92 ke\n\ngs ff 228k\nManufacturing and construction f] 2.91 kg\n‘Aviation and shipping | 1.00 kg\n\nFugitive emissions | 0.374 ke\n\nOther fuel combustion | 0.248 kg\n\nData source: Climate Watch (2025); Population based on various sources (2024)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/carbon-tax-trading-coverage.png",
+                "extracted_text": "Share of CO, emissions covered by a carbon price, 2024\n\nCarbon dioxide emissions are included in this figure if they are covered by a carbon tax or trading system.\n\n20% 40% 60% 80% 100%\n10% 30% 50% 70% 90%\n\nNo carbon pric\n\nZZ\n\nData source: Dolphin and Merkle (2024) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-co2-embedded-in-trade.png",
+                "extracted_text": "Share of CO, emissions embedded in trade, 2023\n\nExported or imported emissions as a percentage of domestic production emissions. Positive values (red)\nrepresent net importers of CO;. Negative values (blue) represent net exporters of CO;.\n\nNo data -100% -30%  -10% 0% 10% 30% 100%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-cumulative-co2-oil.png",
+                "extracted_text": "Share of cumulative CO, emissions from oil, 2024\n\nCumulative emissions of carbon dioxide (CO.) from oil since the first year of available data, measured as a\npercentage of global cumulative emissions of CO; from oil.\n\nNodata 0% 0.2% 05% 1% 2% 5% 10% 20%\nI LT\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-share-of-co2-emissions.png",
+                "extracted_text": "Share of global CO, emissions\n\nCarbon dioxide (CO,) emissions from fossil fuels and industry. Land-use change emissions are not included.\n\n100%\n80%\n60%\n40%\nChina\n20% United States\nIndia\nEuropean Union (27)\nCanada\nBrazil\n0% : South Africa\n1750 1800 1850 1900 1950 2000 2024 | United Kingdom\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-co2-cement.png",
+                "extracted_text": "Share of global CO, emissions from cement, 2024\n\nAnnual emissions of carbon dioxide (CO) from cement, measured as a percentage of global emissions of CO,\nfrom cement in the same year.\n\nNodata 0% 0.2% 05% 1% 2% 5% 10% 20%\nI LT\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-co2-coal.png",
+                "extracted_text": "Share of global CO, emissions from coal, 2024\n\nAnnual emissions of carbon dioxide (CO) from coal, measured as a percentage of global emissions of CO;\nfrom coal in the same year.\n\nNodata 0% 0.05% 0.2% 05% 1% 2% 5% 10% 20% 50%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-co2-flaring.png",
+                "extracted_text": "Share of global CO, emissions from flaring, 2024\n\nAnnual emissions of carbon dioxide (CO:) from flaring, measured as a percentage of global emissions of COz\nfrom flaring in the same year.\n\nNodata 0% 0.2% 0.5% 1% 2% 5% 10%\nOO ————\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-co2-gas.png",
+                "extracted_text": "Share of global CO, emissions from gas, 2024\n\nAnnual emissions of carbon dioxide (CO;) from gas, measured as a percentage of global emissions of CO,\nfrom gas in the same year.\n\nNodata 0% 0.2% 05% 1% 2% 5% 10% 20%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-land-use-global-share.png",
+                "extracted_text": "Share of global CO, emissions from land-use change, 2024\n\nEmissions from land-use change can be positive or negative depending on whether these changes emit\n(positive) or sequester (negative) carbon.\n\nNo data -3% 1% 0.3% -01% 0% 01% 03% 1% 3% 10%\na I CC\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-co2-oil.png",
+                "extracted_text": "Share of global CO, emissions from oil, 2024\n\nAnnual emissions of carbon dioxide (CO;) from oil, measured as a percentage of global emissions of CO, from\noil in the same year.\n\nNodata 0% 0.1% 0.2% 05% 1% 2% 5% 10%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-co2-including-land.png",
+                "extracted_text": "Share of global CO, emissions including land-use change, 2024\n\nEmissions include those from fossil fuels and industry, and land-use change.\n\n= <—e\n\nNo data 0% 0.2% += 0.5% 1% 2% 5% 10%\nem OC  —\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Emissions from land-use change can be positive or negative depending on whether carbon is emitted or sequestered,"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-co2-emissions-vs-population.png",
+                "extracted_text": "Share of global CO, emissions vs. share of population, 2024\n\nThis measures fossil fuel and industry emissions. Land-use change emissions are not included.\n\nShare of global emissions (plotted on a logarithmic axis)\n\n‘hina\n10% . dada\nRussia\npti\n% gfe pints\n© Bafigladesh\nMorocco *\n0.1% pigla\n sighanistan\né\n0.01%\nAruba . :\nora” 5 rte con Repub\n001% $0 Pee Genta atican Repu\nNau\n0.001%\nqual\n0.001% 0.01% 01% 1% 10%\n\nShare of world population (plotted on a logarithmic axis)\n\nData source: Global Carbon Budget (2025); World Bank (2025); HYDE (2023); Gapminder (2022); UN WPP (2024)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nir World\ninData\n\nLatest income group\n|B Low-income countries\n\nBH Lower-middle-income\ncountries\n\n1 Upper-middle-income\ncountries\n\n| High-income countries"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-of-global-annual-co-emissions-from-other-industry.png",
+                "extracted_text": "Share of global annual CO, emissions from other industry, 2024\n\nAnnual emissions of carbon dioxide (CO.) from other industry sources, measured as a percentage of global\nemissions of CO; from other industry sources in the same year.\n\nNo data 0% 1% 2% 5% 10% 20% 50%\nE aa\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/consumption-co2-emissions-vs-population.png",
+                "extracted_text": "Share of global consumption-based CO, emissions vs. share of\npopulation, 2023\n\nConsumption-based emissions include those from fossil fuels and industry. Land-use change emissions are not included.\n\nShare of global consumption-based emissions (plotted on a logarithmic axis)\n\nChina’\n10% i\nIndia,\nBussia\nGermany Indonesia\nFrance © Pl\n1%\n. eleiuy Rrzentina®$ Bangladesh\nKuwait, * te olombia .\nee Altria Fe\nLeland zerbajiany NeP=l\nom ee enya\nin” Croatia * ‘\naBatrsin, . Cote divdie\nMalta Ltyiao * Fosty Rica oo\nBrunei Syprus” yainaica i Smereon\n. Seana * Sg. dMaddhascar\n0.01% eo Malawi\n0.01% 0.1% 1% 10%\n\nShare of world population (plotted on a logarithmic axis)\n\nData source: Global Carbon Budget (2025); World Bank (2025); HYDE (2023); Gapminder (2022); UN WPP (2024)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nLatest income group\n\nB Low-income countries\n\n| Lower-middle-income\ncountries\n\n1H Upper-middle-income\ncountries\n\n High-income countries"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-of-cumulative-co2.png",
+                "extracted_text": "Share of global cumulative CO, emissions\n\nCumulative emissions are the running sum of annual emissions since 1750. This measures fossil fuel and\nindustry emissions. Land-use change emissions are not included.\n\n100%\n80%\n60%\n40%\nUnited States\n20% European Union (27)\nChina\nUnited Kingdom\now y India\n1750 1800 1850 1900 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-cumulative-co2-gas.png",
+                "extracted_text": "Share of global cumulative CO, emissions from burning gas, 2024\n\nCumulative emissions of carbon dioxide (CO,) from gas since the first year of available data, measured as a\npercentage of global cumulative emissions of CO, from gas.\n\nNodata 0% 01% 0.2% 05% 1% 2% 5% 10% 20%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-cumulative-co2-cement.png",
+                "extracted_text": "Share of global cumulative CO, emissions from cement, 2024\n\nCumulative emissions of carbon dio\na percentage of global cumulative emi\n\nle (CO.) from cement since the first year of available data, measured as\nions of CO; from cement.\n\nNodata 0% 01% 0.2% 05% 1% 2% 5% 10% 20%\n\nT I\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-cumulative-co2-coal.png",
+                "extracted_text": "Share of global cumulative CO, emissions from coal, 2024\n\nCumulative emissions of carbon dioxide (CO.) from coal since the first year of available data, measured as a\npercentage of global cumulative emissions of CO, from coal.\n\nNodata 0% 0.2% 05% 1% 2% 5% 10% 20%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-cumulative-co2-flaring.png",
+                "extracted_text": "Share of global cumulative CO, emissions from flaring, 2024\n\nCumulative emissions of carbon dioxide (CO.) from flaring since the first year of available data, measured as a\npercentage of global cumulative emissions of CO; from flaring.\n\nNodata 0% 0.1% 0.2% 0.5% 1% 2% 5% 10%\nI Sl\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-of-global-cumulative-co-emissions-from-land-use-change.png",
+                "extracted_text": "Share of global cumulative CO, emissions from land-use change,\n2024\n\nEmissions from land-use change can be positive or negative depending on whether these changes emit (positive) or\nsequester (negative) carbon. Cumulative emissions are the running sum of emissions since 1850.\n\nNo data 0% 0.2% 05% 1% 2% 5% 10%\nem CO\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-of-global-cumulative-co-emissions-from-other-industry.png",
+                "extracted_text": "Share of global cumulative CO, emissions from other industry, 2024\n\nCumulative emissions of carbon dioxide (CO,) from other industry sources since the first year of available data,\nmeasured as a percentage of global cumulative emissions of CO, from other industry sources.\n\nNodata 0% 0.01% 0.03% 01% 03% 1% 3% 10% 30% — 100%\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-cumulative-co2-including-land.png",
+                "extracted_text": "Share of global cumulative CO, emissions including land-use\nchange, 2024\n\nEmissions include those from fossil fuels and industry, and land-use change. This is measured as the cumulative total\nsince 1850.\n\nNo data 0% 01% 0.2% 05% 1% 2% 5% 10% 20%\naml\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\n\nNote: Emissions from land-use change can be positive or negative depending on whether carbon is emitted or sequestered,"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-ghg-emissions.png",
+                "extracted_text": "Share of global greenhouse gas emissions, 2024\n\nGreenhouse gas emissions include carbon dioxide, methane and nitrous oxide from all sources, including\nland-use change. They are measured in tonnes of carbon dioxide-equivalents over a 100-year timescale.\n\nNo data 0% 02% 05% 1% 2% 5% 10% 20%\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY\nNote: Land-use change emissions can be negative."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-food-emissions.png",
+                "extracted_text": "Share of global greenhouse gas emissions from food, 2015\n\nFood system emissions include agriculture, land-use change, and supply chain emissions (transport,\npackaging, food processing, retail, cooking, and waste). Emissions are quantified based on food production,\nnot consumption. This means they do not account for international trade.\n\nNodata 0% 0.1% 0.2% 05% 1% 2% 5% 10%\nCO\n\nData source: Crippa et al. (2021) (QurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-global-methane-emissions.png",
+                "extracted_text": "Share of global methane emissions, 2024\n\nIncludes methane emissions from fossil fuels, industry and agricultural sources.\n\nNodata 0% 0.1% 0.2% 05% 1% 2% 5% 10%\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/share-nitrous-oxide-emissions.png",
+                "extracted_text": "Share of global nitrous oxide emissions, 2024\n\nNitrous oxide (N,O) emissions are measured in tonnes of carbon dioxide-equivalents.\n\nNodata 0% 0.1% 0.2% 05% 1% 2% 5% 10%\nE LTT\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/food-share-total-emissions.png",
+                "extracted_text": "Share of national greenhouse gas emissions that come from food,\n2015,\n\nFood system emissions include agriculture, land-use change, and supply chain emissions (transport, packaging, food\nprocessing, retail, cooking, and waste). Emissions are quantified based on food production, not consumption. This means\nthey do not account for international trade.\n\nNo data 10% 20% 30% 40% 50% 60% 70% 80% 90%\n\nData source: Crippa et al. (2021) (QurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/support-public-action-climate.png",
+                "extracted_text": "Share that think people in their country should act to tackle climate\nchange\n\nBased on representative surveys of almost 130,000 people across 125 countries. Participants were asked: \"Do you think\nthat people in [their country should try to fight global warming?\"\n\nNo data 75% 80% 85% 90% — 95%\n\nData source: Andre et al. (2024). Globally representative evidence on the actual and perceived support for climate action\nOurWorldinData.org/climate-change | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/net-zero-targets.png",
+                "extracted_text": "Status of net-zero carbon emissions targets\n\nThe inclusion criteria for net-zero commitments may vary from country to country. For example, the inclusion of\ninternational aviation emissions; or the acceptance of carbon offsets. To see the year for which countries have\npledged to achieve net-zero, hover over the country in the interactive version of this chart.\n\nBi Achieved (self-declared) [J Pledged In Law [ll In Policy Document [lJ Proposed [7] No data\n\nData source: Energy and Climate Intelligence Unit, Data-Driven EnviroLab, NewClimate Institute, Oxford Net Zero - Net Zero Tracker (2023)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/production-vs-consumption-co2-emissions.png",
+                "extracted_text": "Territorial and consumption-based CO, emissions\n\nConsumption-based emissions include those from fossil fuels and industry. Land-use change emissions are not\n\nincluded.\n\nWi Territorial e\nUnited States\n\neet\nset\naBt\n2B\n28\net\n\not 7\n1990 1995 2000 20052010\n\nChina\napt\n108\napt\neet\n4Bt\n2Bt\n\not 7\n1990 1995 2000 20052010\n\nData source: Global Carbon Budget (2025)\n\nnS Ml Consumption-based emissions\n\n2015\n\n2015\n\n2024\n\n2024\n\nUnited Kingdom\n\n700M\n600M t\n500M t\n400M t\n300M t\n200M t\n100M t\not 7 :\n1990 1995 200020052010 «2015 2024\nIndia\n\nBt\n\n2set\n\n2Bt\n\n1set\n\n1Bt\n\n500M t\n\not 7 :\n1990 1995 200020052010 «2015 2024\n\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/prod-cons-co2-per-capita.png",
+                "extracted_text": "ir World\n\nTerritorial vs. consumption-based CO, emissions per capita inData\n\nConsumption-based emissions are national emissions that have been adjusted for trade. They are territorial\nemissions minus emissions embedded in exports, plus emissions embedded in imports.\n\n[i Territorial emissions | Consumption-based emissions\n\nUnited Kingdom United States China\n\nIndia France Germany\nPa SS\n\noe ———=—=—__\na\n‘9% 2000 2005 2010 2015 2004 ‘v0 —<2000 «2005 2010 2015 024 990 —<m0od «2005 2010 2015 2024\n\not\n\nData source: Global Carbon Budget (2025); Population based on various sources (2024)\nOurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/total-ghg-emissions-excluding-lufc.png",
+                "extracted_text": "Total greenhouse gas emissions, excluding land use and forestry,\n2024\n\nGreenhouse gas emissions are measured in tonnes of carbon dioxide-equivalents per person. Contributions from land-use\nchange and forestry are not included.\n\nNodata Ot 10 million t 30 milliont 100 milliont 300 milliont 1billiont — 3billiont 10 billion t\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/food-transport-emissions.png",
+                "extracted_text": "Transport's share of global greenhouse gas emissions from food\n\nTransport is responsible for 4.8% of global greenhouse gas emissions from the food system. Shown is the\nbreakdown by transport type in 2015.\n\nRail 0.72%\n\nShipping 0.17%\n\nAviation | 0.02%\n\nData source: Crippa et al. (2021) (QurWorldinData.org/environmental-impacts-of-food | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/carbon-emissions-trading-system.png",
+                "extracted_text": "Which countries have a carbon emissions trading system? 2024\n\nA country is marked as having an emissions trading system (ETS) if at least one sector is covered by one.\n\ni Has an ETS [METS only at the sub-national level [J NoETS [7] No data\n\nData source: Dolphin and Merkle (2024) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/carbon-tax-instruments.png",
+                "extracted_text": "Which countries have a carbon tax? 2024\nAccountry is marked as having a carbon emissions tax instrument if at least one sector has implemented one.\n\ni Has a carbon tax [lj Carbon tax only at the sub-national level [lJ No carbon tax [7] No data\n\nData source: Dolphin and Merkle (2024) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/net-zero-target-set.png",
+                "extracted_text": "Which countries have set a net-zero emissions target?\n\nCountries are shown as having a net-zero emissions target if they have: achieved net-zero already; have it\nwritten in law; in their policy document or have made a public pledge. The year for which countries have\npledged to achieve net-zero varies.\n\nHi Net-zero achieved or pledged _[\"] Not pledged\n\nData source: Energy and Climate Intelligence Unit, Data-Driven EnviroLab, NewClimate Institute, Oxford Net Zero - Net Zero Tracker (2023)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/absolute-change-co2.png",
+                "extracted_text": "Year-on-year change in CO, emissions, 2024\n\nAbsolute annual change in carbon dioxide (CO,) emissions, measured in tonnes.\n\n-50 million t -20 million t -10 milliont Ot 10 million 20 milliont 50 million t 100 million t\n\nee EEE\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/deforestation-co2-trade-by-product.png",
+                "extracted_text": "Annual CO, emissions from deforestation by product, Brazil\n\nThis measures the amount of CO: emissions linked to deforestation for food production - itis trade-adjusted,\nto reflect the carbon footprint of diets within a given country. It is based on the annual average over the period\n\nfrom 2010 to 2014.\n\nVegetables, fruits, nuts fff 12.85 milion t\nRice ff] 10.28 milion t\n\nCilseed products fl 7.54 milion t\n\nSugar ff 6.62 milion t\n\nOther crops ff 5.09 milion t\n\nWheat | 3.11 millon t\n\nOther cereals | 2.33 milion t\n\nPlant fibers | 1.13 milion t\n\nOther meat products Ot\n\nOurWorldinData.org/forests-and-deforestation | CC BY\n\nData source: Pendrill et al. (2019)\nNote: Trade adjustment means that deforestation linked to the production of imported food products is added to a country's total; exported\n\n‘emissions are subtracted from its total."
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-deforestation-for-food.png",
+                "extracted_text": "Annual CO, emissions from deforestation for food production\n\nTonnes of CO, emi \\s linked to deforestation for food production - it is trade-adjusted, to reflect the carbon\nfootprint of diets within a given country. Based on the annual average over the period from 2010 to 2014.\n\nNodata Ot 3milliont 10 milliont 30 million t 100 million t 300 million t\n\nData source: Pendrill et al. (2019) OurWorldinData.org/forests-and-deforestation | CC BY\n\nNote: Trade adjustment means that deforestation linked to the production of imported food products is added to a country's total; exported\n‘emissions are subtracted from its total"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co2-other-industry.png",
+                "extracted_text": "Annual CO, emissions from other industry, 2024\n\nAnnual emissions of carbon dioxide (CO;) from other industry sources, measured in tonnes.\n\nNo data Ot A million t 3 milliont 10 million t 30 million t 100 million t\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-domestic-aviation.png",
+                "extracted_text": "CO, emissions from domestic air travel, 2024\n\nDomestic aviation represents flights which depart and arrive within the same country.\n\nNodata Ot 100,000t 300,000t imilliont 3mi\n\nt 10 million t 30 million t 100 million t\n\nData source: OECD (2025) (OurWorldinData.org/transport | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-international-aviation.png",
+                "extracted_text": "CO, emissions from international aviation, 2024\nInternational aviation emissions are here allocated to the country of departure of each flight.\n\nNodata Ot  300,000t 1milliont milion t_ 10 million t 30 million t\n\nData source: OECD (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-emissions-transport.png",
+                "extracted_text": "CO, emissions from transport, 2022\n\nEmissions are measured in tonnes. Domestic aviation and shipping emissions are included at the national\nlevel. International aviation and shipping emissions are included only at the global level.\n\nNodata Ot Lmilliont — 3milliont 10 million t 0 million t 100 million t 300 milliont 1 billion t\n\nData source: Climate Watch (2025) (OurWorldinData.org/transport | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/carbon-dioxide-emissions-factor.png",
+                "extracted_text": "Carbon dioxide emissions factors\n\nEmissions factors quantify the average CO; output per unit of energy. They are measured in kilograms of CO;\nper megawatt-hour (MWh) of energy from various fossil fuel sources.\n\nha 0.2\nOil Shale and Tar Sands (In 225.2 ke\nCoke Oven Coke and Lignite Coke iI 355.2 ke\nPeat i 262.6 ke\nLgrite i 263.6 ke\nAnthracite Si 52.28 ke\nSub-Bituminous Coa! It 225.96 ks\n2er I 250.52 3\nCise Ct  265.75 1s\n‘hale Ct I 259.9 2\nCrude Ci! I 262.28 ke\nJet Gasoline [I 252 kc\nAviation Gasoline [Iii 252k\nMotor Gasoline SiG 249.48 ke\nNatural Gas SG 201.96 ke\n\nData source: IPCC - Emission Factor Database (2025) (OurWorldinData.org/fossil-fuels | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/global-warming-land.png",
+                "extracted_text": "Contribution to global mean surface temperature rise from agriculture\nand land use, 2024\n\nThe global mean surface temperature change as a result of a country or region's cumulative emissions of carbon dioxide,\nmethane, and nitrous oxide. This is for land use and agriculture only.\n\nNo data 0°C 0.001°C 0.002°C 0.005°C 001°C 002°C 005°C\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/global-warming-fossil.png",
+                "extracted_text": "Contribution to global mean surface temperature rise from fossil\nsources, 2024\n\nThe global mean surface temperature change as a result of a country or region's cumulative emissions of carbon dioxide,\nmethane, and nitrous oxide. This is for fossil fuel and industry emissions only ~ it does not include land use or agriculture.\n\nNo data 0.001 °C 0,002°C 0.005°C 001°C 002°C 005°C 01°C 02°C\n\nData source: Jones et al. (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/co2-heating-cooling.png",
+                "extracted_text": "Global carbon emissions from heating and cooling\n\nMeasured in tonnes of carbon dioxide equivalents. Heating includes space and water heating. Emissions from\ncooling — mostly air conditioning — measure emissions from electricity consumption but do not include\nrefrigerants used in AC units.\n\n45 billion t\n\nHeating\n\nbillion t\n\n3.5 billion t\n\n3 billion t\n\n2.5 billion t\n\n2billion t\n\n1.5 billion t\n\n1 billion t Cooling\n\n500 million t\n\not\n2010 2012 2014 2016 2018 2020 2022\n\nData source: International Energy Agency (IEA). Buildings. (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/ghg-emissions-plastic-stage.png",
+                "extracted_text": "Greenhouse gas emissions from plastic by life-cycle stage, 2015 to\n2019\n\nEmissions are measured in tonnes of carbon dioxide-equivalents. 'End-of-l\nas recycling, incineration or landfill emissions.\n\nfe' refers to waste management practices, such\n\n1.8 billion t Im End-of-life\n\n| Production and conversion\n\n2015 2016 2017 2018 2019\n\n1.6 billion t\n\n1.4 billion t\n\n1.2 billion t\n\n1 billion t\n\n800 million t\n\n600 million t\n\n400 million t\n\n200 million t\n\not\n\nData source: OECD (2022) (OurWorldinData.org/plastic-pollution | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/greenhouse-gas-emissions-from-plastics.png",
+                "extracted_text": "Greenhouse gas emissions from plastics, 2019 inData\n\nir World\n\nEmissions are measured in tonnes of carbon dioxide-equivalents.\n\nAlllifecycle stages\n\nMethane fff 25701 nition:\n\nNitrous oxide | 14.58 million t\n\nEnd-of-life\n\nAll greenhouse million\nhouse [Bp 299.12 milion t\n\nMethane\n\nCarbon\n\n10.21 million t\n\nNitrous oxide | 2.01 milion t\n\nData source: OECD (2022)\n\nProduction and conversion\n\nMethane fff 140.31 tone\n\nNitrous oxide | 12.57 million t\n\n(OurWorldinData.org/plastic-pollution | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/global-change-over-the-last-50-years.png",
+                "extracted_text": "How have things changed? World ‘nData\n\nChange captured by a range of socioeconomic and environmental indicators, measured relative to the first\nyear.\n\n++400%\nFish catch\n++350%\nMeat production\nGas production\n+300% Energy use\n+250%\nCO, emissions\nCaloric supply\n++200% Oil production\nCereal yield\nGDP per capita\n+150% Population\n\nCoal production\n\n+100%\nFreshwater use\n\n+50%\n\nCropland\nAgricultural land\n\n40%\n\n1965 1970 1980 1990 2000 2010 2024\n\nData source: Food and Agriculture Organization of the United Nations (FAO), via World Bank (2025) and other sources\nOurWorldinData.org/biodiversity | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/methane-emissions-agriculture.png",
+                "extracted_text": "Methane emissions from agriculture, 2022\n\nMethane (CH,) emissions are measured in tonnes of carbon dioxide-equivalents.\n\nNodata Ot A million t — 3 milliont 10 milliont 30 million 100 million t 300 million t\n\nData source: Climate Watch (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/nitrous-oxide-agriculture.png",
+                "extracted_text": "Nitrous oxide emissions from agriculture, 2022\nNitrous oxide (N,O) emissions are measured in tonnes of carbon dioxide-equivalents.\n\nNo data Ot 3milliont 10 milliont 30 million t_ 100 million t 300 million t\nZZ\n\nData source: Climate Watch (2025) ‘OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-co2-food-deforestation.png",
+                "extracted_text": "Per capita CO, emissions from deforestation for food production\n\nTonnes of CO; emissions per person linked to deforestation for food production - itis trade-adjusted, to reflect\nthe carbon footprint of diets within a given country. Based on the annual average over the period from 2010 to\n\n2014.\n\nLuxembourg nl 2.7 t\n22h ey 272:\nIndonesia i 1.24 t\nTaiwan TT 1.08 t\nBelgium a 0.97 ¢\nNetherlands Si 0.95 t\nSwitzerland iS 0.64 +\nGermany SN 0.51 t\nFrance INN 0.42 t\nSpain NN 0.42 t\nSweden SN 0.41 t\nUnited Kingdom SN 0.39 t\nJapan SE 0.38 ¢\nUnited States NS 0.35 t\nChina 0.14 t\nSouth Africa [J 0.09 t\nIndia J 0.08 t\n\nData source: Pendrill et al. (2019) OurWorldinData.org/forests-and-deforestation | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/per-capita-nitrous-oxide-agriculture.png",
+                "extracted_text": "Per capita nitrous oxide emissions from agriculture, 2022\n\nNitrous oxide (N,O) emissions are measured in kilograms of carbon dioxide-equivalents.\n\na ae\n\nGS\n\nNodata Okg 100kg 200kg 500kg 1,000kg 2,000 kg\n\nData source: Climate Watch (2025); Population based on various sources (2024)\n(OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            },
+            {
+                "image_url": "https://ourworldindata.org/grapher/annual-co-emissions-by-region.png",
+                "extracted_text": "Annual CO, emissions by world region ‘nData\n\nEmissions from fossil fuels and industry are included, but not land-use change emissions. International aviation\nand shipping are included as separate entities, as they are not included in any country's emissions.\n\n40 billion t International\naviation\nInternational\n35 billion t shipping\nOceania\nAsia (excl. China\n30 billion t and India)\n25 billion t\nChina\n20 billion t\n15 billion t India\nAfrica\nSouth America\n10 billion t North America\n(excl. USA)\nUnited States\n5 billion t\n\nEuropean Union\n(27)\nEurope (excl.\not EU-27)\n\n1750 1800 1950 2000 2024\n\nData source: Global Carbon Budget (2025) (OurWorldinData.org/co2-and-greenhouse-gas-emissions | CC BY"
+            }
+        ]
+    }
+}
